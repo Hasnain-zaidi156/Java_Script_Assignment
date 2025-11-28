@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM</title>
+</head>
+
+<body>
+    <script>
+        let balance = 5000000;
+
+        let amount = prompt(" How Many Amount withdraw?");
+        let money = Number(amount);
+
+        if (isNaN(money) || money <= 0) {
+            document.write("Enter Correct Amount.");
+        } else {
+            if (money > balance) {
+                document.write("Insufficient Balance In Your Account.");
+            } else {
+                balance -= money;
+                document.write('Transaction Successful! New Balance:',balance);
+            }
+        }
+
+    </script>
+</body>
+
+</html>

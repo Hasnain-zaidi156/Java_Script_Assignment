@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pass or fail</title>
+</head>
+
+<body>
+    <script>
+        let m1 = prompt("Enter English Marks:");
+        let m2 = prompt("Enter Math Marks:");
+        let m3 = prompt("Enter Urdu Marks:");
+
+        let a = Number(m1), b = Number(m2), c = Number(m3);
+
+        if (isNaN(a) || isNaN(b) || isNaN(c)) {
+            document.write("Enter Correct Marks.");
+        } else {
+            let total = a + b + c;
+
+
+            if (total >= 520) {
+                document.write("Pass. Total Marks: " + total);
+            } else {
+                document.write("Fail. Total Marks: " + total);
+            }
+        }
+    </script>
+</body>
+
+</html>
